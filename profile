@@ -24,7 +24,7 @@ umask 022
 
 # set up fallback default PS1
 : "${HOSTNAME:=$(hostname)}"
-PS1='\w $ '
+PS1='%/ $ '
 #[ "$(id -u)" = "0" ] && PS1="${PS1}# "
 #[ "$(id -u)" = "0" ] || PS1="${PS1}\$ "
 
